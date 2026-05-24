@@ -1,0 +1,44 @@
+[
+    {
+      "name": "STORE_NU",
+      "mode": "NULLABLE",
+      "type": "INTEGER",
+      "description": "Store Number",
+      "fields": []
+    },
+    {
+      "name": "EFCT_DT",
+      "mode": "NULLABLE",
+      "type": "STRING",
+      "description": "Date when data was obtained",
+      "fields": []
+    },
+    {
+      "name": "TRAFFIC_QN",
+      "mode": "NULLABLE",
+      "type": "INTEGER",
+      "description": "Traffic Quantify",
+      "fields": []
+    },
+    {
+      "name": "TRAN_QN",
+      "mode": "NULLABLE",
+      "type": "INTEGER",
+      "description": "Transactions Quantity",
+      "fields": []
+    },
+    {
+      "name": "FILENAME",
+      "mode": "NULLABLE",
+      "type": "STRING",
+      "description": "Name of the file from where data was imported",
+      "fields": []
+    },
+	{
+	"name": "EXTRACT_TIMESTAMP",
+	"mode": "NULLABLE",
+	"type": "TIMESTAMP",
+	"description": "Timestamp of the loaded record",
+	"fields": []
+	}
+  ]

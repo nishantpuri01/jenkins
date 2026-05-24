@@ -1,0 +1,9 @@
+type: table
+name: aditya_birla.TRAFFIC_STG_HIST
+description: "This hist table stores history of the traffic data for franchise partner Aditya Birla"
+properties:
+  schema: schema.json
+  time_partitioning_type: DAY
+  time_partitioning_expiration: 0
+  require_partition_filter: false
+  time_partitioning_field: EXTRACT_TIMESTAMP

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "STORE_NU",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "AE Communicated store number for a single store location",
+    "fields": []
+  },
+  {
+    "name": "SKU",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "AE assigned barcode for an item (Item SKU)",
+    "fields": []
+  },
+  {
+    "name": "TRAN_NU",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Partners POS Transaction Number for a sale",
+    "fields": []
+  },
+  {
+    "name": "TRAN_DT",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Date on which the transaction occured (MM/DD/YYYY Format)",
+    "fields": []
+  },
+  {
+    "name": "UNIT_SALES",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Quantity sold in this transaction for the specified Item (SKU)",
+    "fields": []
+  },
+  {
+    "name": "SALE_AMT",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Total sales amount for specified item (SKU) in 999999999999999.999 format (LESS VAT)",
+    "fields": []
+  },
+  {
+    "name": "SEQ_NU",
+    "mode": "NULLABLE",
+    "type": "INTEGER",
+    "description": "Sequence Number generated through tradestone table",
+    "fields": []
+  },
+  {
+    "name": "ERROR_CD",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Error Code",
+    "fields": []
+  },
+  {
+    "name": "PRES_CLEAR_IND",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "'P' for Presentation/'C' for Clearance/'K Locally Sourced Item/Space is acceptable",
+    "fields": []
+  },
+  {
+    "name": "MKT_COUPON",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Space or Marketing Coupon code",
+    "fields": []
+  },
+  {
+    "name": "CAT_CD",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Category Code",
+    "fields": []
+  },
+  {
+    "name": "DEPT_NO",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Department Description",
+    "fields": []
+  },
+  {
+    "name": "CLASS_NO",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Class Number",
+    "fields": []
+  },
+  {
+    "name": "STYLE_NO",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Style Number",
+    "fields": []
+  },
+  {
+    "name": "STYLE_DESC",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Style Description",
+    "fields": []
+  },
+  {
+    "name": "COLOR_CD",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Color Number",
+    "fields": []
+  },
+  {
+    "name": "SIZE_CD",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Size Code",
+    "fields": []
+  },
+  {
+    "name": "LOCAL_FLG",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Locally sourced flag",
+    "fields": []
+  },
+  {
+    "name": "FILENAME",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "File name of vendor",
+    "fields": []
+  },
+  {
+    "name": "EXTRACT_TIMESTAMP",
+    "mode": "NULLABLE",
+    "type": "TIMESTAMP",
+    "description": "Timestamp of the loaded record",
+    "fields": []
+  }
+]

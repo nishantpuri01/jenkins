@@ -1,0 +1,6 @@
+type: table
+name: aditya_birla.INVENTORY_STG
+description: "This table stores the inventory data for franchise partner ADITYA_BIRLA"
+properties:
+  schema: schema.json
+

@@ -1,0 +1,62 @@
+[
+  {
+    "description": "Indicates if an employee is active (true) or inactive (false)", 
+    "mode": "NULLABLE", 
+    "name": "ENABLED", 
+    "type": "STRING"
+  }, 
+  {
+    "description": "Either the employee Id or the network user Id", 
+    "mode": "NULLABLE", 
+    "name": "SAMACCOUNTNAME", 
+    "type": "STRING"
+  }, 
+  {
+    "description": "Employee Id", 
+    "mode": "NULLABLE", 
+    "name": "EMPLOYEEID", 
+    "type": "STRING"
+  }, 
+    {
+    "description": "Employee's first name", 
+    "mode": "NULLABLE", 
+    "name": "FIRSTNAME", 
+    "type": "STRING"
+  },
+    {
+    "description": "Employee's last name", 
+    "mode": "NULLABLE", 
+    "name": "LASTNAME", 
+    "type": "STRING"
+  },
+  {
+    "description": "Store, Region, District, Department for the user", 
+    "mode": "NULLABLE", 
+    "name": "DEPARTMENT", 
+    "type": "STRING"
+  }, 
+  {
+    "description": "User's job title", 
+    "mode": "NULLABLE", 
+    "name": "TITLE", 
+    "type": "STRING"
+  }, 
+  {
+    "description": "Indicate the Business Unit that the Employee belongs to", 
+    "mode": "NULLABLE", 
+    "name": "BUSINESSUNIT", 
+    "type": "STRING"
+  }, 
+  {
+    "description": "AE email address", 
+    "mode": "NULLABLE", 
+    "name": "EMAIL_ADDRESS", 
+    "type": "STRING"
+  },     
+  {
+    "description": "Timestamp data is loaded into GCP", 
+    "mode": "NULLABLE", 
+    "name": "EXTRACT_TIMESTAMP", 
+    "type": "TIMESTAMP"
+  }
+]

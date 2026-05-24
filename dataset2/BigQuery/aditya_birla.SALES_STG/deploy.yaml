@@ -1,0 +1,5 @@
+type: table
+name: aditya_birla.SALES_STG
+description: "This table stores the sales data for franchise partner Aditya Birla"
+properties:
+  schema: schema.json

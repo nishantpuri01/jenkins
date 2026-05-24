@@ -1,0 +1,100 @@
+[
+  {
+    "name": "STORE_NU",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Store No.",
+    "fields": []
+  },
+  {
+    "name": "SKU",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Short SKU associated to Item",
+    "fields": []
+  },
+  {
+    "name": "POSTING_DT",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Date that represents end of day for this feed - YYYY-MM-DD",
+    "fields": []
+  },
+  {
+    "name": "CLASS_ID",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Class ID",
+    "fields": []
+  },
+  {
+    "name": "STYLE_ID",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Style ID",
+    "fields": []
+  },
+  {
+    "name": "SIZE_ID",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Size ID",
+    "fields": []
+  },
+  {
+    "name": "COLOR_ID",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Color ID",
+    "fields": []
+  },
+  {
+    "name": "DEPT_ID",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Department ID",
+    "fields": []
+  },
+  {
+    "name": "INVN_QN",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Inventory Quantity",
+    "fields": []
+  },
+  {
+    "name": "PRES_CLEAR_IND",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Flag Indicating values P or C",
+    "fields": []
+  },
+  {
+    "name": "CAT_CD",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Category Code",
+    "fields": []
+  },
+  {
+    "name": "FILENAME",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": "Name of the file which was processed",
+    "fields": []
+  },
+  {
+    "name": "SEQ_NU",
+    "mode": "NULLABLE",
+    "type": "INTEGER",
+    "description": "A sequence no of a record",
+    "fields": []
+  },
+  {
+    "name": "EXTRACT_TIMESTAMP",
+    "mode": "NULLABLE",
+    "type": "TIMESTAMP",
+    "description": "Timestamp at which data was loaded into hist table.",
+    "fields": []
+  }
+]

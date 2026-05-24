@@ -1,0 +1,7 @@
+type: table
+name: activedirectory.ASSOCIATES_ACTIVE
+description: 'Store Associates Activedirectory extracts '
+properties:
+  schema: schema.json
+  label: business_owner:pna
+  
